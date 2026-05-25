@@ -1,1 +1,4 @@
-# Cracker-tp4
+Il est préférable d'utiliser SHA-256 plutôt que MD5 principalement pour des raisons de sécurité et de fiabilité cryptographique.
+Résistance aux collisions (Vulnérabilité du MD5) : Le MD5 produit une empreinte de 128bits, ce qui le rend vulnérable aux attaques par collision (où deux fichiers ou mots de passe différents génèrent le même résultat). Le SHA-256 produit une empreinte de 256 bits, offrant une sécurité exponentiellement plus élevée.
+Sécurité des mots de passe : En raison de sa faible complexité, le MD5 n'est plus du tout recommandé pour le stockage des mots de passe. Le SHA-256, associé à une technique de salage (ajout de données aléatoires), est le standard recommandé pour protéger les données sensibles.
+Intégrité des fichiers : Bien que le MD5 puisse encore être toléré pour vérifier si un fichier a été corrompu lors d'un téléchargement non critique, il est facilement falsifiable. Le SHA-256 garantit une intégrité totale et est utilisé dans les environnements exigeants (signatures numériques, certificats HTTPS, blockchain).
